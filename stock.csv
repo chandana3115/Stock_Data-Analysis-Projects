@@ -1,0 +1,19 @@
+stock,sector,Price start,end_price,rp
+TSLA,Automotive,600.0,880.0,46.67
+AAPL,Technology,120.5,175.2,45.39
+MSFT,Technology,210.1,280.5,33.51
+TCS,Technology,3100.0,3500.0,12.9
+AMZN,Technology,3100.0,3500.0,12.9
+JPM,Financials,95.0,105.0,10.53
+JNJ,Healthcare,140.0,154.0,10.0
+PFE,Healthcare,35.0,38.5,10.0
+GOOG,Technology,1500.0,1650.0,10.0
+HDFC,Financials,1500.0,1650.0,10.0
+BAC,Financials,25.0,27.5,10.0
+C,Financials,50.0,55.0,10.0
+NKE,Consumer Discretionary,90.0,99.0,10.0
+RELIANCE,Energy,2200.0,2400.0,9.09
+BAJAJ-AUTO,Automotive,4800.0,5200.0,8.33
+WMT,Consumer Staples,140.0,150.0,7.14
+KO,Consumer Staples,45.0,47.25,5.0
+BABA,Consumer Discretionary,180.0,160.0,-11.11
